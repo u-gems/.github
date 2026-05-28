@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./social-preview.png" alt="μ-gems on GitHub" />
+  <img src="./social-preview.jpg" alt="μ-gems on GitHub" />
 </p>
 
 # μ-gems
